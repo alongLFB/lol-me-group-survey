@@ -17,8 +17,15 @@ jobs:
           key: ${{ secrets.SERVER_SSH_KEY }}   # 服务器私钥
           port: ${{ secrets.SERVER_PORT || 22 }}
           script: |
+            mkdir -p ~/github
+            cd ~/github
+            if [ ! -d "lol-ai-eval" ]; then
+              git clone https://github.com/alongLFB/lol-ai-eval.git
+            fi
             cd ~/github/lol-me-group-survey
             git pull origin master
             echo "${{ secrets.ENV_FILE }}" > .env.local
             npm install
-            pm2 restart melol-survey || pm2 start server.js --name melol-survey
+            export APP_PORT=$(grep -E '^PORT=' .env.local | cut -d '=' -f2)
+            export APP_PORT=${APP_PORT:-3020}
+            pm2 restart melol-survey || pm2 start server.js --name melol-survey -p $APP_PORT
