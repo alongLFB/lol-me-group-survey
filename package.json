@@ -1,7 +1,7 @@
 {
-  "name": "lol-euw-group-survey",
+  "name": "lol-me-group-survey",
   "version": "1.0.0",
-  "description": "League of Legends EUW Server WeChat Group Survey",
+  "description": "League of Legends ME Server WeChat Group Survey",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

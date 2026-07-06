@@ -442,7 +442,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         // 1) Export Summary TXT
         exportSumTxtBtn.addEventListener('click', () => {
-            let summaryTxt = "====== LOL 欧服群友数据看板汇总报告 ======\n";
+            let summaryTxt = "====== LOL 中东服群友数据看板汇总报告 ======\n";
             summaryTxt += `报告生成时间: ${new Date().toLocaleString()}\n`;
             summaryTxt += `总参与人数: ${totalMembers} 人\n`;
             summaryTxt += `平均年龄: ${avgAge} 岁\n`;
@@ -505,7 +505,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 summaryTxt += "暂无收集到问卷数据。\n";
             }
 
-            downloadFile(summaryTxt, "LOL欧服数据看板汇总报告.txt", "text/plain;charset=utf-8;");
+            downloadFile(summaryTxt, "LOL中东服数据看板汇总报告.txt", "text/plain;charset=utf-8;");
         });
 
         // 2) Export Summary CSV
@@ -549,12 +549,12 @@ document.addEventListener('DOMContentLoaded', async () => {
                 });
             }
 
-            downloadFile(summaryCsv, "LOL欧服数据看板汇总报告.csv", "text/csv;charset=utf-8;");
+            downloadFile(summaryCsv, "LOL中东服数据看板汇总报告.csv", "text/csv;charset=utf-8;");
         });
 
         // 3) Export Raw Txt
         exportRawTxtBtn.addEventListener('click', () => {
-            let txtContent = "====== LOL 欧服群友明细报表 ======\n";
+            let txtContent = "====== LOL 中东服群友明细报表 ======\n";
             txtContent += `导出时间: ${new Date().toLocaleString()}\n`;
             txtContent += `总参与人数: ${data.length}\n`;
             txtContent += "======================================\n\n";
@@ -583,7 +583,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             } else {
                 txtContent += "暂无详细提交数据。\n";
             }
-            downloadFile(txtContent, "LOL欧服群友明细报表.txt", "text/plain;charset=utf-8;");
+            downloadFile(txtContent, "LOL中东服群友明细报表.txt", "text/plain;charset=utf-8;");
         });
 
         // 4) Export Raw CSV
@@ -611,7 +611,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 ];
                 csvContent += row.map(escapeCSV).join(",") + "\n";
             });
-            downloadFile(csvContent, "LOL欧服群友明细报表.csv", "text/csv;charset=utf-8;");
+            downloadFile(csvContent, "LOL中东服群友明细报表.csv", "text/csv;charset=utf-8;");
         });
     }
 

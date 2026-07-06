@@ -1,4 +1,4 @@
-# LOL EUW Group Survey (欧服英雄联盟群友资料采集系统)
+# LOL ME Group Survey (中东服英雄联盟群友资料采集系统)
 
 这是一个专为“英雄联盟 (League of Legends)”微信/Discord 玩家群设计的**群友资料收集系统与动态数据看板**。通过现代且极具质感的玻璃拟物化 (Glassmorphism) UI，快速收集群友的游戏信息，帮助大家更方便地寻找开黑队友。
 
@@ -24,7 +24,7 @@
 ### 1. 克隆与安装依赖
 ```bash
 git clone <your-repo-url>
-cd lol-euw-group-survey
+cd lol-me-group-survey
 npm install
 ```
 
@@ -46,7 +46,7 @@ node server.js
 启动后即可在浏览器中访问：`http://localhost:3030`
 如果要在服务器端进行生产环境部署，强烈推荐使用 `pm2`：
 ```bash
-pm2 start server.js --name euwlol-survey
+pm2 start server.js --name melol-survey
 ```
 
 ## 🪄 维护指南：更新游戏最新英雄

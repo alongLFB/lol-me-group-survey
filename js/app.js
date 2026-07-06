@@ -196,7 +196,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             // 格式规范验证
             if (!data.gameId.includes('#')) {
-                showToast(`❌ 【游戏 ID】格式不规范，必须包含 '#' 符号 (如 劫#EUW)！`, true);
+                showToast(`❌ 【游戏 ID】格式不规范，必须包含 '#' 符号 (如 劫#ME)！`, true);
                 return;
             }
 
