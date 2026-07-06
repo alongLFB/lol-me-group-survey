@@ -19,8 +19,8 @@ jobs:
           script: |
             mkdir -p ~/github
             cd ~/github
-            if [ ! -d "lol-ai-eval" ]; then
-              git clone https://github.com/alongLFB/lol-ai-eval.git
+            if [ ! -d "lol-me-group-survey" ]; then
+              git clone https://github.com/alongLFB/lol-me-group-survey.git
             fi
             cd ~/github/lol-me-group-survey
             git pull origin master
