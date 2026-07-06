@@ -19,5 +19,6 @@ jobs:
           script: |
             cd ~/github/lol-me-group-survey
             git pull origin master
+            echo "${{ secrets.ENV_FILE }}" > .env.local
             npm install
             pm2 restart melol-survey || pm2 start server.js --name melol-survey
